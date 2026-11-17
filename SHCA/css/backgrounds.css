@@ -12,9 +12,6 @@ body { /* Just figured out you can apply all of them with one class, may make it
 /* Sign-in & Account BG -SR */
 body.accounts { background-image: url('../images/accountBG.svg'); }
 
-/* Landing BG. Very temporary, I do not love it as is. -SR */
-body.landing { background-image: url('../images/landingBG.svg');}
-
 /* Dashboard BG - SR*/
 body.dashboard { background-image: url('../images/googleMapOfDenton.png'); }
 

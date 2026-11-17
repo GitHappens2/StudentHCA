@@ -1,25 +1,36 @@
 /* Custom Properties -SR
 ----------------------------------------*/
 
+/* Background
+----------------------------------------*/
+
+/* Landing BG. Very temporary, I do not love it as is. -SR */
+body.landing { background-image: url('../images/landingBG.svg');}
+
 /* Heading Sign-in Button -SR
 ----------------------------------------*/
 header {
-  position: left;
+  height: 150px;
+  display: flex;
+  justify-content: right;
 }
 
 /* Logo Centerpiece -SR
 ----------------------------------------*/
-.center-container {
-  border: 2px solid rgb(75 70 74);
-  border-radius: 0.5em;
-  font: 1.2em sans-serif;
-  
-  height: 200px;
+#logo {
   display: flex;
-  align-items: center;
   justify-content: center;
 }
 
+.centered {
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: flex;
+  justify-content: center;
+}
+
+/* WORK IN PROGRESS
+----------------------------------------*/
 
 .dropdown-container{ /* Dropdown Container Positinal and Disply Content KH*/
     position: relative;
