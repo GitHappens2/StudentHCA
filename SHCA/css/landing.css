@@ -1,33 +1,37 @@
-/* Custom Properties -SR
-----------------------------------------*/
+/* ------------ CUSTOM PROPERTIES ------------ */
 
-/* Background
-----------------------------------------*/
-
-/* Landing BG. Very temporary, I do not love it as is. -SR */
-body.landing { background-image: url('../images/landingBG.svg');}
-
-/* Heading Sign-in Button -SR
-----------------------------------------*/
+/* ------------ HTML ELEMENTS ------------ */
 header {
   height: 150px;
   display: flex;
   justify-content: right;
 }
 
-/* Logo Centerpiece -SR
-----------------------------------------*/
-#logo {
-  display: flex;
-  justify-content: center;
+/* ------------ CLASSES ------------ */
+.inlineplease { /* Learning the basics of grids, not in love with this lol -SR */
+  display: grid;
+  grid-template-columns: 75px 75px;
+  align-items: start;
+  justify-content: space-between;
 }
 
 .centered {
-  font-family: Arial, Helvetica, sans-serif;
-
   display: flex;
   justify-content: center;
 }
+
+/* ------------ ID's ------------ */
+#logo { /* Logo centerpiece -SR*/
+  display: flex;
+  justify-content: center;
+}
+
+#search { /* Used to submit filter options and go to dashboard. Currently just goes to the dashboard page. -SR */
+  padding-top: 20px;
+}
+
+
+
 
 /* WORK IN PROGRESS
 ----------------------------------------*/
@@ -51,7 +55,6 @@ header {
   background-color: #2980B9;
 }
 
-
 .dropdown { /*Drop down Box KH*/
   position: relative;
   display: inline-block;
@@ -66,14 +69,12 @@ header {
   z-index: 1;
 }
 
-
 .dropdown-content a { /*Items within the dropdown box KH*/
   color: black;
   padding: 12px 16px;
   text-decoration: none;
   display: block;
 }
-
 
 .dropdown-content a:hover {background-color: #ddd;} /*Hover fuctionality for drop down Options KH*/
 

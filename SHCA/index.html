@@ -10,28 +10,37 @@
     <!-- Scripts -->
     <script src="scripts/script.js" defer></script>
     <!-- Links and Stylesheets -->
-     <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/general.css"> <!-- General CSS Styles -SR-->
+    <link rel="stylesheet" href="css/landing.css">
 </head>
 <body class="landing">
     <!-- GLOBAL HEADER -->
     <header>
         <!-- Sign-in Button -SR -->
-         <div id="sign-in">
-            <img src="person.png" alt="a small little person right here">
-            <p><a href="signin.html">Sign In</a></p>
+         <div class="inlineplease">
+            <div>
+                <img src="images/lilperson.svg" 
+                 width="50px"
+                 alt="a small little person right here">
+            </div>
+            <div>
+                <h3><a href="signin.html">Sign In</a></h3>
+            </div>
          </div>
     </header>
 
     <!-- MAIN -->
     <main>
         <!-- Centerpiece for page -SR -->
-        <div id="logo">
+         <div id="logo">
             <img src="images/logo.svg"
             width="350px";
              alt="A picture of a book behind a graduation cap with a heart inside of it.">
         </div>
+
+        <!-- Text and Buttons -SR -->
         <div class="centered">
-            <p>Let's find the right doctor for you</p>
+            <h2>Let's find the right doctor for you</h2>
         </div>
         <div class="centered">
             <!-- This section needs more comments -SR -->
@@ -62,10 +71,11 @@
                 </div>
             </div>
         </div>
-        
-        <div class="centered">
-            <p><a href="dashboard.html">Move to dashboard</a></p>
+        <div class="centered" id="search">
+            <a href="dashboard.html">Search</a>
         </div>
+        
+
     </main>
 
     <!-- GLOBAL FOOTER -->

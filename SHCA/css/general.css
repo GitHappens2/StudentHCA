@@ -1,0 +1,18 @@
+/* This file maintains our fonts, backgrounds, and other css styles
+   that would be repetitive to put in each file -SR */
+
+/* ------------ BACKGROUNDS ------------ */
+body.landing    { background-image: url('../images/landingBG.svg'); }         /* Very temporary, I do not love it as is. -SR */
+body.accounts   { background-image: url('../images/accountBG.svg'); }         /* Sign-in & Account BG -SR */
+body.dashboard  { background-image: url('../images/googleMapOfDenton.png'); } /* Dashboard BG - SR*/
+body.profile    { background-image: url('../images/profileBG.svg'); }         /* Profile BG, still not 100% sold - SR */
+
+/* ------------ HTML ELEMENTS ------------ */
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    font-family: Arial, Helvetica, sans-serif; /* TBD!!!! Not sure what to use but this is just what I chose for now -SR */
+}
+
+/* Potentially place the nav bar css in here? -SR */

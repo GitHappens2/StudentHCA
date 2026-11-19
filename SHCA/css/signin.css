@@ -1,0 +1,36 @@
+/* ------------ CUSTOM PROPERTIES ------------ */
+
+/* ------------ HTML ELEMENTS ------------ */
+header{
+    height: 150px;
+}
+
+/* ------------ CLASSES ------------ */
+.box {
+    padding: 10px;
+
+    border: solid;
+    border-radius: 25px;
+    
+    background-color: white;
+}
+
+.box-heading {
+    display: flex;
+    justify-content: center;
+}
+
+.centered {
+    display: flex;
+    justify-content: center;
+}
+
+/* .box-heading-text { Will potentially use} */
+
+/* ------------ ID's ------------ */
+#box-logo {
+    border: solid;
+    border-radius: 105px;
+
+    background-color: white;
+}
