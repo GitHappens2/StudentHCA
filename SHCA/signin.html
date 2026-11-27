@@ -24,38 +24,40 @@
     <main>
         <div class="box">
             <!-- The Sign-in Box -SR -->
-            <div class="box-centered"> <!-- Heading Section -->
+            <div class="box-title"> <!-- Heading Section -->
                 <div>
                     <h1>Sign In</h1>
                     <p>or <a href="creation.html">create an account</a></p>
                 </div>
                 <div>
                     <img src="images/logo-whitebg.svg"
-                    width="100px"
+                    width="110px" height="110px"
                     alt="A picture of a book behind a graduation cap with a heart inside of it.">
                 </div>
             </div>
 
-            <!-- Form Section -->
-            <form action="" method="get" class="box-centered">
-                <div>
-                    <div> <!-- Username Section -->
-                        <label for="s_username">Username</label> <br>
-                        <input type="text" id="s_username" name="s_username" placeholder="GiantHamster26">
+            <div class="box-text">
+                <!-- Form Section -->
+                <form action="" method="get">
+                    <div>
+                        <div> <!-- Username Section -->
+                            <label for="s_username">Username</label> <br>
+                            <input type="text" id="s_username" name="s_username" placeholder="GiantHamster26">
+                        </div>
+                        <div> <!-- Password Section -->
+                            <label for="s_password">Password</label> <br>
+                            <input type="text" id="s_password" name="s_password" placeholder="Password">
+                        </div>
+                        <div> <!-- Remember Me Section -->
+                            <input type="checkbox" id="s_remember" name="s_remember">
+                            <label for="s_remember" id="s_remember">Remember Me</label>
+                        </div>
+                        <div> <!-- Submit Button Section -->
+                            <button type="submit">Sign In</button>
+                        </div>
                     </div>
-                    <div> <!-- Password Section -->
-                        <label for="s_password">Password</label> <br>
-                        <input type="text" id="s_password" name="s_password" placeholder="Password">
-                    </div>
-                    <div> <!-- Remember Me Section -->
-                        <input type="checkbox" id="s_remember" name="s_remember">
-                        <label for="s_remember">Remember Me</label>
-                    </div>
-                    <div> <!-- Submit Button Section -->
-                        <button type="submit">Sign In</button>
-                    </div>
-                </div>
-            </form> <!-- END of Sign-in Box -->
+                </form> <!-- END of Sign-in Box -->
+            </div>
         </div>
     </main>
 
