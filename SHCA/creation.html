@@ -8,53 +8,75 @@
     <!-- Title -->
     <title>Account Creation</title>
     <!-- Links and Stylesheet -->
-     <link rel="stylesheet" href="css/backgrounds.css"> <!-- Gives the page the background from Figma -->
+    <link rel="stylesheet" href="css/general.css"> <!-- General CSS Styles -SR-->
+    <link rel="stylesheet" href="css/signin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 </head>
 <body class="accounts">
     <!-- GLOBAL HEADER -->
     <header>
-        <!-- Logo --> <!-- Probably going to move this down??? -SR -->
-        <img src="images/logo.svg" alt="A picture of a book behind a graduation cap with a heart inside of it.">
     </header>
 
     <!-- MAIN -->
     <main>
-        <!-- The Account Creation Box -SR -->
-         <form action="" method="">
-            <div> <!-- Heading for the box -->
-                <h1>Account Creation</h1>
-                <p>or <a href="signin.html">sign in here</a></p> 
+        <div class="box">
+            <!-- The Account Creation Box -SR -->
+            <div class="box-title"> <!-- Heading Box -->
+                <div>
+                    <h1>Account Creation</h1>
+                    <p>or <a href="signin.html">sign in here</a></p> 
+                </div>
+                <div>
+                    <img src="images/logo-whitebg.svg"
+                    width="110px" height="110px"
+                    alt="A picture of a book behind a graduation cap with a heart inside of it.">
+                </div>
             </div>
-            <div> <!-- Username Section -->
-                <label for="username">Username</label>
-                <input type="text" id="username" name="username" placeholder="burgerPleaseFRFR" required>
-            </div>
-            <div> <!-- Insurance Section -->
-                INSURANCE
-            </div>
-            <div> <!-- Password Section -->
-                <label for="password">Password</label>
-                <input type="text" id="password" name="password" required>
-            </div>
-            <div>
-                <label for="confirm_pw">Confirm Password</label>
-                <input type="text" id="confirm_pw" name="confirm_pw" required>
-            </div>
-            <div> <!-- Remember Me Checkbox -->
-                <input type="checkbox" id="remember" name="remember">
-                <label for="checkbox" id="remember">Remember Me</label>
-            </div>
-            <div> <!-- Create Button section -->
-                <button type="submit">Create Account</button>
-                <a href="dashboard.html">Go to Dashboard</a>
-            </div>
-            <!-- THIS IS WHERE WE WILL TAKE DATA AND THEN SEND IT OFF TO THE BACKEND -SR -->
+            
+            <div class="box-text">
+                <!-- Form Section -->
+                <form action="" method="post">
+            
+                <div> <!-- Username Section -->
+                    <label for="username">Username</label> <br>
+                    <input type="text" id="username" name="username" placeholder="GiantGuinea27" required>
+                </div>
+                <div> <!-- Insurance Section -->
+                    <label for="insurance-dropdown">Insurance</label> <br>
+                    <select name="insurance" id="insurance-dropdown">
+                        <option value="1">Insurance 1</option>
+                        <option value="2">Insurance 2</option>
+                        <option value="3">Insurance 3</option>
+                    </select>
+                </div>
+                <div> <!-- Password Section -->
+                    <label for="password">Password</label> <br>
+                    <input type="text" id="password" name="password" placeholder="Password" required>
+                </div>
+                <div>
+                    <label for="confirm_pw">Confirm Password</label> <br>
+                    <input type="text" id="confirm_pw" name="confirm_pw" placeholder="Confirm Password" required>
+                </div>
+                <div> <!-- Remember Me Checkbox -->
+                    <input type="checkbox" id="a_remember" name="remember">
+                    <label for="checkbox" id="a_remember">Remember Me</label>
+                </div>
+                <div> <!-- Create Button section -->
+                    <button type="submit">Create Account</button> <br>
+                    <a href="dashboard.html">Go to Dashboard</a>
+                </div>
+                <!-- THIS IS WHERE WE WILL TAKE DATA AND THEN SEND IT OFF TO THE BACKEND -SR -->
          </form>
+         <!-- END of AC Box -->
+            </div>
+        </div>
     </main>
 
     <!-- GLOBAL FOOTER -->
     <footer>
-
     </footer>
 </body>
 </html>

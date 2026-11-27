@@ -1,0 +1,41 @@
+/* This file maintains our fonts, backgrounds, and other css styles
+   that would be repetitive to put in each file -SR */
+/* ------------ CUSTOM PROPERTIES ------------ */
+:root {
+    /* Colors */
+    --scarlet-rush:  #D24949;
+    --glaucous:      #7089C2;
+    --emerald:       #57CC99;
+    --ghost-white:   #F7F7FF;
+    --shadow-gray:   #241F21;
+
+    /* Styles */
+    --primary-color:    var(--scarlet-rush) ;
+    --secondary-color:  var(--glaucous);
+    --bg-light:         var(--ghost-white);
+    --bg-dark:          var(--shadow-gray);
+   
+}
+
+.kantumruy-pro { /* ALl the possible variables for the font -SR */
+  font-family: "Kantumruy Pro", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 48pt;
+  font-style: normal;
+}
+
+/* ------------ BACKGROUNDS ------------ */
+body.landing    { background-image: url('../images/landingBG.svg'); }         /* Very temporary, I do not love it as is. -SR */
+body.accounts   { background-image: url('../images/accountBG.svg'); }         /* Sign-in & Account BG -SR */
+body.dashboard  { background-image: url('../images/googleMapOfDenton.png'); } /* Dashboard BG - SR*/
+body.profile    { background-image: url('../images/profileBG.svg'); }         /* Profile BG, still not 100% sold - SR */
+
+/* ------------ HTML ELEMENTS ------------ */
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    font-family: "Kantumruy Pro", sans-serif; /* Just embedded this w/ Google! -SR */
+}
+
+/* Potentially place the nav bar css in here? -SR */

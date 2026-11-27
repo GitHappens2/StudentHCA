@@ -1,0 +1,74 @@
+/* SIGNIN STYLES -SR */
+/* ------------ HTML ELEMENTS ------------ */
+
+/* --- START of Center Box -SR --- */
+* { box-sizing: border-box; }
+
+html { height: 100%; }
+
+body {
+    margin: 0;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* --- END of Center Box -SR --- */
+
+header{ height: 150px; }
+
+a { color: var(--secondary-color); }
+
+h1 {
+    font-size: 48pt;
+    font-family: "Kantumruy Pro", sans-serif;
+
+    margin-top: -1px;
+    margin-bottom: -15px;
+}
+
+label {
+    font-size: 24pt;
+}
+/* ------------ CLASSES ------------ */
+.box {
+    padding: 10px;
+
+    border: solid;
+    border-radius: 25px;
+    
+    border-color: var(--bg-light);
+    background-color: var(--bg-light);
+}
+
+.box-title {
+    display: flex;
+    justify-content: center;
+
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 15px;
+
+    gap: 120px;
+}
+
+.box-text {
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+/* ------------ ID's ------------ */
+#s_remember {
+    margin-top: 10pt;
+    margin-bottom: 10pt;
+
+    font-size: 12pt;
+}
+
+#a_remember {
+    margin-top: 10pt;
+    margin-bottom: 10pt;
+
+    font-size: 12pt;
+}

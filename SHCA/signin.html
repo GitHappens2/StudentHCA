@@ -1,5 +1,4 @@
 <!-- SIGNIN PAGE -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,60 +6,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Title -->
-    <title>Login</title>
+    <title>Sign In</title>
     <!-- Links and Stylesheets -->
-    <link rel="stylesheet" href="css/backgrounds.css"> <!-- Gives the page the background from Figma -->
+    <link rel="stylesheet" href="css/general.css"> <!-- General CSS Styles -SR-->
+    <link rel="stylesheet" href="css/signin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 </head>
 <body class="accounts"> 
     <!-- GLOBAL HEADER -->
     <header>
-        <!-- Logo -->
-        <img src="images/logo.svg" alt="A picture of a book behind a graduation cap with a heart inside of it.">
-        
-        <!-- NavBar, use this at the top of every page, UPDATE WHICH ONE IS THE "active" CLASS WJF
-        <nav class ="navbar">
-        <div class="logo"><a href="index.html">index</a></div>
-        
-        <ul class="nav-links">
-            <li><a href="signin.html" class="active" > sign-in   </a></li>
-            <li><a href="creation.html"              > creation  </a></li>
-            <li><a href="index.html"                 > index     </a></li>
-            <li><a href="dashboard.html"             > dashboard </a></li>
-            <li><a href="favorites.html"             > favorites </a></li>
-            <li><a href="profile.html"               > profile   </a></li>
-        </ul>
-        </nav> DONT KNOW IF THIS PAGE NEEDS IT - SR -->
     </header>
 
     <!-- MAIN -->
     <main>
-        <!-- The Sign-in Box -SR -->
-        <form action="">
-            <div> <!-- Heading Section -->
-                <h1>Sign In</h1>
-                <p>or <a href="creation.html">create an account</a></p>
+        <div class="box">
+            <!-- The Sign-in Box -SR -->
+            <div class="box-title"> <!-- Heading Section -->
+                <div>
+                    <h1>Sign In</h1>
+                    <p>or <a href="creation.html">create an account</a></p>
+                </div>
+                <div>
+                    <img src="images/logo-whitebg.svg"
+                    width="110px" height="110px"
+                    alt="A picture of a book behind a graduation cap with a heart inside of it.">
+                </div>
             </div>
-            <div> <!-- Username Section -->
-                <label for="s_username">Username</label>
-                <input type="text" id="s_username" name="s_username" placeholder="User1234">
+
+            <div class="box-text">
+                <!-- Form Section -->
+                <form action="" method="get">
+                    <div>
+                        <div> <!-- Username Section -->
+                            <label for="s_username">Username</label> <br>
+                            <input type="text" id="s_username" name="s_username" placeholder="GiantHamster26">
+                        </div>
+                        <div> <!-- Password Section -->
+                            <label for="s_password">Password</label> <br>
+                            <input type="text" id="s_password" name="s_password" placeholder="Password">
+                        </div>
+                        <div> <!-- Remember Me Section -->
+                            <input type="checkbox" id="s_remember" name="s_remember">
+                            <label for="s_remember" id="s_remember">Remember Me</label>
+                        </div>
+                        <div> <!-- Submit Button Section -->
+                            <button type="submit">Sign In</button>
+                        </div>
+                    </div>
+                </form> <!-- END of Sign-in Box -->
             </div>
-            <div> <!-- Password Section -->
-                <label for="s_password">Password</label>
-                <input type="text" id="s_password" name="s_password">
-            </div>
-            <div> <!-- Remember Me Section -->
-                <input type="checkbox" id="s_remember" name="s_remember">
-                <label for="s_remember">Remember Me</label>
-            </div>
-            <div> <!-- Submit Button Section -->
-                <button type="submit">Sign In</button>
-            </div>
-        </form>
+        </div>
     </main>
 
     <!-- GLOBAL FOOTER -->
     <footer>
-
     </footer>
 </body>
 </html>

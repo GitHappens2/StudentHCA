@@ -1,0 +1,63 @@
+/* SIGNIN STYLES -SR */
+/* ------------ HTML ELEMENTS ------------ */
+* { box-sizing: border-box; }
+html { height: 100%; }
+main {
+    margin: 0px;
+    padding-top: 0px;
+
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    list-style-type: none;
+    list-style-position: inside;
+    padding-inline-start: 20px;
+}
+
+h2 {
+    font-size: 32pt;
+}
+
+table {
+  table-layout: fixed;
+}
+
+td {
+    padding-left: 50px;
+}
+/* ------------ CLASSES ------------ */
+.left-banner {
+    width: 25%;
+    height: 100vh;
+
+    padding-top: 10px;
+    padding-left: 50px;
+
+    background-color: #F7F7FF;
+}
+
+.center-info {
+    width: 75%;
+    height: 100vh;
+    
+    padding-top: 10px;
+    padding-left: 50px;
+}
+
+.pictures {
+    line-height: 5;
+
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    border: solid;
+    border-color: black;
+    border-radius: 50px;
+
+    background-color: var(--scarlet-rush);
+}
+/* ------------ ID's ------------ */

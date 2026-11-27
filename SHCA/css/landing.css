@@ -1,3 +1,39 @@
+/* ------------ HTML ELEMENTS ------------ */
+header {
+  height: 150px;
+  display: flex;
+  justify-content: right;
+}
+
+/* ------------ CLASSES ------------ */
+.inlineplease { /* Learning the basics of grids, not in love with this lol -SR */
+  display: grid;
+  grid-template-columns: 75px 75px;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+}
+
+/* ------------ ID's ------------ */
+#logo { /* Logo centerpiece -SR*/
+  display: flex;
+  justify-content: center;
+}
+
+#search { /* Used to submit filter options and go to dashboard. Currently just goes to the dashboard page. -SR */
+  padding-top: 20px;
+}
+
+
+
+
+/* WORK IN PROGRESS
+----------------------------------------*/
+
 .dropdown-container{ /* Dropdown Container Positinal and Disply Content KH*/
     position: relative;
     display: center;
@@ -13,11 +49,9 @@
   cursor: pointer;
 }
 
-
 .dropbtn:hover, .dropbtn:focus { /*Button Hover Color KH*/
   background-color: #2980B9;
 }
-
 
 .dropdown { /*Drop down Box KH*/
   position: relative;
@@ -33,14 +67,12 @@
   z-index: 1;
 }
 
-
 .dropdown-content a { /*Items within the dropdown box KH*/
   color: black;
   padding: 12px 16px;
   text-decoration: none;
   display: block;
 }
-
 
 .dropdown-content a:hover {background-color: #ddd;} /*Hover fuctionality for drop down Options KH*/
 

@@ -39,7 +39,7 @@ header {
 }
 
 .logo a:hover {
-  color: #2563eb;
+  color: var(--secondary-color);
 }
 
 .nav-logo {
