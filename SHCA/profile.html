@@ -9,6 +9,8 @@
     <title>Profile</title>
     <!-- Links and Style Sheets -->
     <link rel="stylesheet" href="css/general.css"> <!-- General CSS Styles -SR-->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/profile.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,37 +34,46 @@
 
     <!-- MAIN -->
     <main>
+        <!-- Settings and Profile Banner -->
+        <div class="left-column">
+            <!-- Username and Profile picture section -SR -->
+            <section id="user"> 
+                <aside>
+                    <img src="images/lilperson.svg"
+                     width="85px"
+                     alt="An icon of a persons head and shoulders">
+                    <h3>Username</h3>
+                    <p>Reviews: #</p>
+                </aside> 
+            </section>
+            <!-- END of Profile Section -->
+
+            <!-- Setings section -SR -->
+            <section id="settings"> 
+                <aside>
+                    <h3>Settings</h3> <br>
+                    <p>Update Password</p> <br>
+                    <p>Update Email</p> <br>
+                    <p>Update Insurance</p> <br>
+                </aside>
+            </section>
+            <!-- END of Settings Sections -->
+        </div>
+        <!-- END of Left Banner -->
+
         <!-- Review Section w/ Placeholder values -SR -->
-        <section>
-            <h2>My Reviews: #</h2>
-            <h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p>
-            <h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p><h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p>
-        </section>
+        <div class="right-centerpiece">    
+            <section id="reviews">
+                <h2>My Reviews: #</h2>
+                <br> <h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p>
+                <br> <h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p>
+                <br> <h3>[Place Reviewed]: [# of Stars] [# of Hearts]</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus cum dolorum facere consequatur, esse illo, recusandae facilis asperiores maxime, architecto ipsam. Libero cupiditate facilis perspiciatis illo similique alias et? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Autem quibusdam reiciendis, accusamus exercitationem debitis sapiente expedita eveniet tenetur, animi aspernatur, recusandae commodi magni necessitatibus officiis nostrum. Deserunt incidunt ipsum repellendus?</p>
+            </section>
+        </div>
         <!-- END of Review Centerpiece -->
-
-        <!-- Username and Profile picture section -SR -->
-        <section> 
-            <aside>
-                <p>Image here</p>
-                <h3>Username</h3>
-                <p>Review #</p>
-            </aside> 
-        </section>
-        <!-- END of Profile Section -->
-
-        <!-- Setings section -SR -->
-        <section> 
-            <aside>
-                <h3>Settings</h3>
-                <p>Update Password</p>
-                <p>Update Email</p>
-                <p>Update Insurance</p>
-            </aside>
-        </section>
-        <!-- END of Settings Sections -->
     </main>
 
     <!-- GLOBAL FOOTER -->

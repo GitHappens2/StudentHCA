@@ -1,0 +1,61 @@
+/* PROFILE STYLES -SR */
+/* ------------ HTML ELEMENTS ------------ */
+* { box-sizing: border-box; }
+html { height: 100vh; }
+main {
+    margin: 50px;
+    padding-top: 0px;
+
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ------------ CLASSES ------------ */
+/* .right-centerpiece {
+} */
+
+.left-column {
+    margin-right: 50px;
+}
+/* ------------ ID's ------------ */
+#user {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: solid;
+    border-color: var(--bg-light);
+    border-radius: 50px;
+    background-color: var(--bg-light);
+
+    width: 250px;
+    height: 250px;
+}
+
+#settings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    border: solid;
+    border-color: var(--bg-light);
+    border-radius: 50px;
+    background-color: var(--bg-light);
+    
+    margin-top: 50px;
+
+    width: 250px;
+    height: 350px;   
+}
+
+#reviews {
+    border: solid;
+    border-color: var(--bg-light);
+    border-radius: 50px;
+    
+    background-color: var(--bg-light);
+
+    padding: 100px;
+    
+}
