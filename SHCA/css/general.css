@@ -27,7 +27,6 @@
 /* ------------ BACKGROUNDS ------------ */
 body.landing    { background-image: url('../images/landingBG.svg'); }         /* Very temporary, I do not love it as is. -SR */
 body.accounts   { background-image: url('../images/accountBG.svg'); }         /* Sign-in & Account BG -SR */
-body.dashboard  { background-image: url('../images/googleMapOfDenton.png'); } /* Dashboard BG - SR*/
 body.profile    { background-image: url('../images/profileBG.svg'); }         /* Profile BG, still not 100% sold - SR */
 
 /* ------------ HTML ELEMENTS ------------ */
