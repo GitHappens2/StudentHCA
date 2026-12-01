@@ -14,6 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<script src="scripts/auth.js" defer></script>
 </head>
 <body class="accounts"> 
     <!-- GLOBAL HEADER -->
@@ -38,22 +39,20 @@
 
             <div class="box-text">
                 <!-- Form Section -->
-                <form action="" method="get">
+                <form id="signin-form" method="post">
                     <div>
                         <div> <!-- Username Section -->
-                            <label for="s_username">Username</label> <br>
-                            <input type="text" id="s_username" name="s_username" placeholder="GiantHamster26">
+                            <label for="s_email">Email</label> <br>
+                            <input type="email" id="s_email" name="email" autocomplete="email" required>
                         </div>
                         <div> <!-- Password Section -->
                             <label for="s_password">Password</label> <br>
-                            <input type="text" id="s_password" name="s_password" placeholder="Password">
+                            <input type="password" autocomplete="current-password" required id="s_password" name="s_password" placeholder="Password">
                         </div>
-                        <div> <!-- Remember Me Section -->
-                            <input type="checkbox" id="s_remember" name="s_remember">
-                            <label for="s_remember" id="s_remember">Remember Me</label>
-                        </div>
+                        
                         <div> <!-- Submit Button Section -->
-                            <button type="submit">Sign In</button>
+                            <p id="auth-status" role="status" aria-live="polite">Loading account service…</p>
+                            <button type="submit" disabled>Sign In</button>
                         </div>
                     </div>
                 </form> <!-- END of Sign-in Box -->

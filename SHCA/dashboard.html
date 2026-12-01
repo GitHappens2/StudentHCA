@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+<script src="scripts/account-session.js" defer></script>
 </head>
 <body class="dashboard">
     <!-- GLOBAL HEADER -->
@@ -42,9 +43,11 @@
 
     <!-- MAIN -->
     <main>
+        <p id="account-status" role="status"></p>
+        <button type="button" id="signout-button" hidden>Sign out</button>
         <!-- These will need to be refined and such. -SR -->
         <div style="float:inline-start;" class="searchfunction">
-            <input type="Text" placeholder="Search..">
+            <input type="Text" placeholder="Enter a city, e.g. Denton" aria-label="Search clinics by city">
         </div>
 
         <div style="float:inline-start;" class="dropdown-container">
@@ -67,9 +70,7 @@
         <div style="float: inline-start;" class="dropdown-container">
             <button type="button">Profile</button>
         </div>
-        <!-- search results get displayed here by dashboard.js
-        div id="results" style="clear: both;"></div> -->
-        <!-- ↑ What is this? -SR  -->
+        <div id="results" role="status" aria-live="polite" style="clear: both;"></div>
     </main>
 
     <!-- GLOBAL FOOTER -->

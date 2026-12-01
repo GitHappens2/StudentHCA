@@ -11,11 +11,10 @@ async function searchClinics(city) {
                 specialties(specialty_name,categories( name ))
             )
         `)
-        .eq('city', city)
+        .ilike('city', city.replace(/[\\%_]/g, character => '\\' + character))
         .order('name');
     if (error) {
-        console.error('supabase error:', error);
-        return [];
+        throw error;
     }
     return data;
 }
@@ -52,9 +51,22 @@ function displayClinics(clinics) {
 
 //when user submits the search form, get the city and search for clinics
 const input = document.querySelector('.searchfunction input');
+let searchVersion = 0;
 input.addEventListener('keydown', async (event) => {
     if (event.key === 'Enter') {
-        const clinics = await searchClinics(input.value.trim());
-        displayClinics(clinics);
+        const version = ++searchVersion;
+        const container = document.getElementById('results');
+        const city = input.value.trim();
+        if (!city) {
+            container.textContent = 'Enter a city, such as Denton.';
+            return;
+        }
+        container.textContent = 'Searching…';
+        try {
+            const clinics = await searchClinics(city);
+            if (version === searchVersion) displayClinics(clinics);
+        } catch {
+            if (version === searchVersion) container.textContent = 'Search could not load. Please try again.';
+        }
     }
 });
