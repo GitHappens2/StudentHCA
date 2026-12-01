@@ -10,6 +10,11 @@
             return;
         }
         button.hidden = false;
+        const accountLink = document.getElementById('account-link');
+        if (accountLink) {
+            accountLink.textContent = 'Dashboard';
+            accountLink.href = 'dashboard.html';
+        }
         button.addEventListener('click', async () => {
             button.disabled = true;
             const { error } = await supabase.auth.signOut();
