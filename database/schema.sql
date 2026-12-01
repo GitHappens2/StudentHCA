@@ -28,3 +28,31 @@ CREATE TABLE providers(
   name TEXT NOT NULL,
   specialty_id INT REFERENCES specialties(specialty_id) ON DELETE SET NULL
 );
+
+
+CREATE TABLE insurance_plan (
+  insurance_plan_id SERIAL PRIMARY KEY,
+  insurance_company TEXT NOT NULL,
+  plan_name TEXT NOT NULL,
+  UNIQUE (insurance_company, plan_name)
+);
+
+ table checks/stores if insurance plans are compatible with chosen health service
+CREATE TABLE clinic_insurance (
+  clinic_id INT NOT NULL REFERENCES clinics(clinic_id) ON DELETE CASCADE,
+  insurance_plan_id INT NOT NULL REFERENCES insurance_plan(insurance_plan_id) ON DELETE CASCADE,
+  PRIMARY KEY (clinic_id, insurance_plan_id)
+);
+
+CREATE TABLE colleges (
+  college_id SERIAL PRIMARY KEY,
+  college_name TEXT NOT NULL UNIQUE,
+  address TEXT,
+  city TEXT
+);
+
+CREATE TABLE profile (
+  id UUID PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
+  user_name TEXT NOT NULL,
+  insurance_plan_id INT REFERENCES insurance_plan(insurance_plan_id) ON DELETE SET NULL
+);
